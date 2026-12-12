@@ -1,0 +1,5 @@
+interface:
+  display_name: "Syntec eHMI 客制与验证"
+  short_description: "区分画面档/画面样板，安全编辑并验证新代 eHMI 画面、Fenu、Action 与进阶客制"
+  brand_color: "#0F766E"
+  default_prompt: "Use $syntec-ehmi to inspect this DiskC workspace, distinguish CustomXml from ScreenTemplate, identify the real screen/Fenu and custom layer, make the requested eHMI change, then validate it statically and in CncMon32."
